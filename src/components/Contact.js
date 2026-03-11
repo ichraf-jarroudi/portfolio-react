@@ -93,7 +93,7 @@ function Contact() {
             <a href="https://github.com/ichraf-jarroudi" target="_blank" rel="noreferrer" className="btn btn-outline-light w-100 px-4">
               🐙 github.com/ichraf-jarroudi
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="btn btn-outline-light w-100 px-4">
+            <a href="https://www.linkedin.com/in/jarroudi-ichraf-057957246" target="_blank" rel="noreferrer" className="btn btn-outline-light w-100 px-4">
               💼 LinkedIn
             </a>
             <hr className="w-100 border-secondary" />
